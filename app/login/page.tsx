@@ -156,7 +156,7 @@ const LoginPageContent = () => {
           </div>
           <h1 className="text-3xl font-bold mb-2">AI 할 일 관리</h1>
           <p className="text-muted-foreground">
-            AI가 도와주는 스마트한 일정 관리 서비스
+            AI가 도와주는 스마트한 할 일 관리
           </p>
         </div>
 
